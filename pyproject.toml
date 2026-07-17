@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Autonomous ML research demo — Yoda OSV language model"
 requires-python = ">=3.11"
 dependencies = [
-    "torch>=2.3",
+    "torch>=2.13.0",
     "numpy>=1.26",
     "rich>=13.0",
     "onnxruntime>=1.25.1",
